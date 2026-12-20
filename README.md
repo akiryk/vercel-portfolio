@@ -7,8 +7,9 @@ First, run the development server:
 ```bash
 npm run dev
 ```
+I deleted this from Vercel.
 
-Domain is hosted with Squarespace.
+Domain is expired but was hosted with Squarespace.
 old Google record was
 host: xjmzbwp4vxap
 type: CNAME
